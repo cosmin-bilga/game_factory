@@ -50,13 +50,18 @@ header {
   }
 
   @media (width > 800px) {
-    justify-content: space-between;
+    justify-content: flex-start;
+
+    > p {
+      margin-left: 17px;
+    }
 
     > #burger-menu {
       display: none;
     }
 
     > #nav-menu {
+      margin-left: auto;
       display: flex;
       align-items: center;
 

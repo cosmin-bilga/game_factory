@@ -44,12 +44,16 @@ header > p {
 }
 @media (width > 800px) {
   header {
-    justify-content: space-between;
+    justify-content: flex-start;
+  }
+  header > p {
+    margin-left: 17px;
   }
   header > #burger-menu {
     display: none;
   }
   header > #nav-menu {
+    margin-left: auto;
     display: flex;
     align-items: center;
   }
