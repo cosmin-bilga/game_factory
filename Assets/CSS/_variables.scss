@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Thai&display=swap");
+
+$font: "Noto Sans Thai", sans-serif;
+$alt-bg: #f3f3f3;
+
+@mixin title-text {
+  font-weight: 600;
+  font-size: 32px;
+}
