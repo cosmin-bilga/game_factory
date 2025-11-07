@@ -555,6 +555,15 @@ footer p {
     justify-content: space-between;
     width: 100%;
   }
+  #footer-footer :nth-child(1) {
+    order: 2;
+  }
+  #footer-footer :nth-child(2) {
+    order: 1;
+  }
+  #footer-footer :nth-child(3) {
+    order: 3;
+  }
 }
 
 #footer-legal {
